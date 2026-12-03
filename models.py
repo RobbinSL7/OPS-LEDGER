@@ -9,7 +9,7 @@ class TransactionRecord:
         self.transaction_date = transaction_date
         self.status = "Pending"
         self.flags = []
-       
+        self.test = []
 
 
     def __str__(self):

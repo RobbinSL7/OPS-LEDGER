@@ -1,0 +1,21 @@
+record_id,department,service_name,authorized_amount,actual_amount,transaction_date
+TXN-1001,Engineering,AWS EC2 Production Cluster,12000.00,11850.50,2026-11-01
+TXN-1002,Engineering,GitHub Enterprise Seats,3200.00,3200.00,2026-11-02
+TXN-1003,IT Operations,Datadog Infrastructure Monitoring,4500.00,5490.00,2026-11-03
+TXN-1004,Finance,SAP S/4HANA Cloud License,8500.00,8500.00,2026-11-04
+TXN-1005,Marketing,Salesforce Marketing Cloud,6000.00,6180.00,2026-11-05
+TXN-1006,Security,CrowdStrike Falcon Endpoint,5200.00,5150.00,2026-11-06
+TXN-1007,Data Analytics,Snowflake Compute Credits,7000.00,9800.00,2026-11-08
+TXN-1008,IT Operations,Okta Workforce Identity,2800.00,2800.00,
+TXN-1009,Engineering,AWS RDS PostgreSQL Multi-AZ,4100.00,4025.75,2026-11-10
+TXN-1010,Marketing,Adobe Creative Cloud Teams,1950.00,1950.00,   
+TXN-1004,Finance,SAP S/4HANA Cloud License,8500.00,8500.00,2026-11-04
+TXN-1012,Security,Splunk Cloud SIEM Ingestion,6500.00,7475.00,2026-11-14
+TXN-1013,Data Analytics,Tableau Creator Licenses,2400.00,2400.00,2026-11-16
+TXN-1014, Engineering , AWS S3 Archive Storage ,1500.00,1420.00, 2026-11-18 
+TXN-1015,IT Operations,ServiceNow ITSM Platform,9000.00,9000.00,2026-11-19
+TXN-1016,Finance,Workday Financial Management,5500.00,-320.00,2026-11-21
+TXN-1017,Engineering,Cloudflare Enterprise WAF,3000.00,3600.00,
+TXN-1018,Marketing,HubSpot CRM Pro Seats,2200.00,2150.00,2026-11-24
+TXN-1012,Security,Splunk Cloud SIEM Ingestion,6500.00,7475.00,2026-11-14
+TXN-1020,Data Analytics,AWS Redshift Reserved Nodes,4800.00,INVALID,2026-11-28
